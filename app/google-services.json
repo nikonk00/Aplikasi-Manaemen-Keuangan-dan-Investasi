@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1092371406301",
+    "project_id": "apk-manajemen-ki",
+    "storage_bucket": "apk-manajemen-ki.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1092371406301:android:364a78adc73e2340d9ea34",
+        "android_client_info": {
+          "package_name": "com.example.manajemenkeuangandaninvestasi"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCWon_AEffOaFo_igMZTKtci394tP2D3zM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

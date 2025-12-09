@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@+id/navigation_home">
+
+    <fragment
+        android:id="@+id/navigation_home"
+        android:name="com.example.manajemenkeuangandaninvestasi.DasboardFragment"
+        android:label="Home"
+        tools:layout="@layout/fragment_dasboard" />
+
+    <fragment
+        android:id="@+id/navigation_transaksi"
+        android:name="com.example.manajemenkeuangandaninvestasi.TambahTransaksiPemasukanFragment"
+        android:label="Transaksi"
+        tools:layout="@layout/fragment_tambah_transaksi_pemasukan">
+        <action
+            android:id="@+id/action_to_pengeluaran"
+            app:destination="@id/navigation_pengeluaran" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_pengeluaran"
+        android:name="com.example.manajemenkeuangandaninvestasi.TambahTransaksiPengeluaranFragment"
+        android:label="Pengeluaran"
+        tools:layout="@layout/fragment_tambah_transaksi_pengeluaran" >
+        <action
+            android:id="@+id/action_to_pemasukan"
+            app:destination="@id/navigation_transaksi" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_portofolio"
+        android:name="com.example.manajemenkeuangandaninvestasi.PortofolioFragment"
+        android:label="Portofolio"
+        tools:layout="@layout/fragment_portofolio" >
+        <action
+        android:id="@+id/action_to_tambahtransaksiportofolio"
+        app:destination="@id/navigation_transaksiportofolio" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_transaksiportofolio"
+        android:name="com.example.manajemenkeuangandaninvestasi.tambahTransaksiPortofolioFragment"
+        android:label="Portofolio"
+        tools:layout="@layout/fragment_tambah_transaksi_portofolio" />
+
+    <fragment
+        android:id="@+id/navigation_laporan"
+        android:name="com.example.manajemenkeuangandaninvestasi.LaporanKeuanganFragment"
+        android:label="Laporan"
+        tools:layout="@layout/fragment_laporan_keuangan" >
+        <action
+            android:id="@+id/action_to_laporaninvestasi"
+            app:destination="@id/navigation_laporaninvestasi" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_laporaninvestasi"
+        android:name="com.example.manajemenkeuangandaninvestasi.LaporanInvestasiFragment"
+        android:label="Laporan"
+        tools:layout="@layout/fragment_laporan_investasi" />
+
+    <fragment
+        android:id="@+id/navigation_profil"
+        android:name="com.example.manajemenkeuangandaninvestasi.ProfilFragment"
+        android:label="Profil"
+        tools:layout="@layout/fragment_profil" >
+        <action
+            android:id="@+id/action_to_ubahprofil"
+            app:destination="@id/navigation_ubahprofil" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_ubahprofil"
+        android:name="com.example.manajemenkeuangandaninvestasi.UbahProfilFragment"
+        android:label="UbahProfil"
+        tools:layout="@layout/fragment_ubah_profil" />
+
+</navigation>

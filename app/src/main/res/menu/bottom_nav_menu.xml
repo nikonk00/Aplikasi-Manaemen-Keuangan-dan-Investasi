@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/navigation_home"
+        android:icon="@drawable/home"
+        android:title="Home"/>
+
+    <item
+        android:id="@+id/navigation_transaksi"
+        android:icon="@drawable/transaksi"
+        android:title="Transaksi"/>
+
+    <item
+        android:id="@+id/navigation_portofolio"
+        android:icon="@drawable/portofolio"
+        android:title="Investasi"/>
+
+    <item
+        android:id="@+id/navigation_laporan"
+        android:icon="@drawable/laporan"
+        android:title="Laporan"/>
+
+    <item
+        android:id="@+id/navigation_profil"
+        android:icon="@drawable/person"
+        android:title="profil"/>
+
+</menu>

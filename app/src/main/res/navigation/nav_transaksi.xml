@@ -1,0 +1,24 @@
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_transaksi"
+    app:startDestination="@+id/fragmenttransaksi">
+
+    <fragment
+        android:id="@+id/fragmenttransaksi"
+        android:name="com.example.manajemenkeuangandaninvestasi.TambahTransaksiPemasukanFragment"
+        tools:layout="@layout/fragment_tambah_transaksi_pemasukan">
+        <action
+            android:id="@+id/action_pengeluaran"
+            app:destination="@id/fragmenttransaksipengeluaran" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/fragmenttransaksipengeluaran"
+        android:name="com.example.manajemenkeuangandaninvestasi.TambahTransaksiPengeluaranFragment"
+        tools:layout="@layout/fragment_tambah_transaksi_pengeluaran" >
+        <action
+            android:id="@+id/action_pemasukan"
+            app:destination="@id/fragmenttransaksi" />
+    </fragment>
+</navigation>

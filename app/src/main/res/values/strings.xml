@@ -1,0 +1,38 @@
+<resources>
+    <string name="app_name">Manajemen Keuangan dan Investasi</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="kategori">Kebutuhan</string>
+    <string name="spinner_hint">Pilih Jenis Kelamin</string>
+    <string-array name="kategori_options">
+        <item>Kebutuhan</item>
+        <item>Keinginan</item>
+        <item>Investasi</item>
+    </string-array>
+    <string-array name="jenis_options">
+        <item>Saham</item>
+        <item>Crypto</item>
+        <item>Emas</item>
+    </string-array>
+    <string-array name="saham_options">
+        <item>BBCA</item>
+        <item>BBRI</item>
+        <item>BMRI</item>
+        <item>TLKM</item>
+        <item>BBNI</item>
+    </string-array>
+    <string-array name="crypto_options">
+        <item>BTC</item>
+        <item>ETH</item>
+        <item>BNB</item>
+        <item>SOL</item>
+        <item>XRP</item>
+    </string-array>
+    <string-array name="emas_options">
+        <item>EMAS</item>
+    </string-array>
+    <string-array name="jenis_kelamin">
+        <item>Laki-laki</item>
+        <item>Perempuan</item>
+    </string-array>
+</resources>
